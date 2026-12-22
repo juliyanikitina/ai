@@ -124,3 +124,6 @@ p, small { color: var(--muted) }
   .button { transition: none }
   .button:hover { transform: none }
 }
+
+.social-links { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-bottom: 20px }
+.social-links .button { min-height: 42px; font-size: 15px }
