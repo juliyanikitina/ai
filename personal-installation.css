@@ -1,15 +1,17 @@
 :root {
-  color-scheme: dark;
-  --red: #631524;
-  --red-deep: #490e1b;
-  --red-bright: #862737;
-  --panel: #6d1d2b;
-  --cream: #fff3df;
-  --muted: #f0d7c3;
+  color-scheme: light;
+  --paper: #fffcf6;
+  --ivory: #f5eddf;
+  --panel: #fff9ee;
+  --ink: #32271d;
+  --muted: #62503e;
+  --bronze: #7e5426;
+  --wine: #68273d;
+  --wine-text: #f7e5d6;
   --gold: #edbe73;
   --gold-bright: #ffdfa0;
   --gold-dark: #b47736;
-  --rule: #e8ba7580;
+  --rule: #d3b88a;
   --button-text: #381b16;
   --gold-surface: linear-gradient(115deg, var(--gold) 0%, var(--gold-bright) 42%, var(--gold) 73%, var(--gold-dark) 120%);
   --display: Georgia, "Times New Roman", serif;
@@ -21,13 +23,13 @@
 html { scroll-behavior: smooth; scroll-padding-top: 20px }
 body {
   margin: 0;
-  color: var(--cream);
-  background: radial-gradient(ellipse at 82% 9%, var(--red-bright), transparent 620px), linear-gradient(160deg, var(--red), var(--red-deep));
+  color: var(--ink);
+  background: radial-gradient(ellipse at 82% 9%, var(--paper), transparent 680px), linear-gradient(160deg, var(--paper), var(--ivory));
   line-height: 1.55;
 }
 img { display: block; max-width: 100%; height: auto }
 a { color: inherit; text-decoration: none }
-a:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 5px }
+a:focus-visible { outline: 2px solid var(--bronze); outline-offset: 5px }
 h1, h2, h3, h4, p, figure { margin: 0 }
 h1, h2, h3, h4 { line-height: 1.14 }
 h1, h2 { font-family: var(--display); font-weight: 500; text-wrap: balance }
@@ -36,27 +38,23 @@ p, small { color: var(--muted) }
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-  gap: clamp(24px, 7vw, 100px);
+  grid-template-columns: clamp(106px, 14vw, 176px) minmax(0, 1fr);
+  gap: clamp(22px, 4vw, 50px);
   align-items: center;
-  padding-block: clamp(34px, 6vw, 84px) 34px;
+  padding-block: clamp(26px, 5vw, 60px) 32px;
 }
-.hero h1 { margin-bottom: 12px; font-size: clamp(42px, 7.7vw, 92px); letter-spacing: -.046em }
-.expertise { color: var(--gold-bright); font-size: clamp(16px, 1.75vw, 21px); max-width: 43ch }
-.hero h2 { max-width: 22ch; margin: 25px 0 11px; font-size: clamp(27px, 3.1vw, 41px); letter-spacing: -.022em }
-.hero-copy > p:not(.expertise) { max-width: 53ch }
-.hero .button { margin-top: 24px }
+.hero h1 { margin-bottom: 7px; font-size: clamp(38px, 6.5vw, 78px); letter-spacing: -.043em }
+.expertise { color: var(--bronze); font-size: clamp(16px, 1.65vw, 20px); max-width: 53ch }
+.hero-copy > p:not(.expertise) { max-width: 60ch; margin-top: 8px }
 .portrait {
   width: 100%;
-  max-width: 470px;
-  justify-self: end;
-  padding: 6px;
-  border: 1px solid var(--gold-dark);
-  border-radius: 22px 22px 90px 22px;
-  background: var(--gold-surface);
-  box-shadow: 0 16px 42px rgb(52 6 15 / 43%);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 10px 24px rgb(89 55 18 / 15%);
 }
-.portrait img { width: 100%; border-radius: 16px 16px 84px 16px }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; transform: scale(1.02) }
 
 .button {
   display: inline-flex;
@@ -71,28 +69,31 @@ p, small { color: var(--muted) }
   font-weight: 700;
   text-align: center;
   line-height: 1.25;
-  box-shadow: inset 0 1px 0 var(--gold-bright), 0 5px 16px rgb(40 6 10 / 25%);
+  box-shadow: inset 0 1px 0 var(--gold-bright), 0 5px 16px rgb(89 55 18 / 16%);
   transition: box-shadow .18s ease, transform .18s ease;
 }
-.button:hover { box-shadow: inset 0 1px 0 var(--cream), 0 5px 19px rgb(255 205 136 / 25%); transform: translateY(-2px) }
+.button:hover { box-shadow: inset 0 1px 0 var(--paper), 0 5px 19px rgb(156 101 34 / 30%); transform: translateY(-2px) }
 
 .benefits { padding-block: 26px 34px; border-block: 1px solid var(--rule) }
 .benefits h2, .individual-option > h2 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -.03em }
+.benefits-intro { max-width: 72ch; margin-top: 12px }
 .benefits ul, .steps { display: grid; list-style: none; padding: 0; gap: 18px; margin: 18px 0 0 }
 .benefits ul { grid-template-columns: repeat(3, minmax(0, 1fr)) }
 .benefits li { border-left: 1px solid var(--rule); padding: 0 16px }
-.benefits h3 { font-size: 19px; color: var(--gold-bright); margin-bottom: 5px }
+.benefits h3 { font-size: 19px; color: var(--bronze); margin-bottom: 5px }
 
 .individual-option { padding-block: clamp(34px, 6vw, 68px) 36px }
 .service-lead { font-size: 17px; margin: 9px 0 21px }
-.offer-panel { overflow: hidden; border: 1px solid var(--rule); border-radius: 18px; background: var(--panel) }
-.individual-newyear { display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); align-items: stretch }
+.offer-panel { overflow: hidden; border: 1px solid var(--rule); border-radius: 18px; background: var(--panel); box-shadow: 0 12px 30px rgb(89 55 18 / 11%) }
+.individual-newyear { display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); align-items: stretch; background: var(--wine); color: var(--wine-text) }
 .individual-cover { width: 100%; align-self: center }
 .individual-offer-copy { align-self: center; padding: clamp(16px, 3vw, 32px) }
 .individual-offer-copy h3 { color: var(--gold-bright); font-family: var(--display); font-size: clamp(24px, 3vw, 36px); font-weight: 500; margin-bottom: 6px }
 .individual-offer-prices { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 13px; margin: 9px 0 }
-.individual-offer-prices del { color: var(--muted); white-space: nowrap }
-.price { color: var(--gold-bright); font-size: clamp(31px, 5vw, 54px); line-height: 1.1; letter-spacing: -.038em; white-space: nowrap }
+.individual-offer-prices del, .individual-offer-copy p { color: var(--wine-text) }
+.individual-offer-prices del { white-space: nowrap }
+.price { color: var(--bronze); font-size: clamp(31px, 5vw, 54px); line-height: 1.1; letter-spacing: -.038em; white-space: nowrap }
+.individual-newyear .price { color: var(--gold-bright) }
 #individual-regular-price { margin: 20px 24px 0 }
 .offer-action { display: flex; align-items: center; flex-wrap: wrap; gap: 9px 17px; padding: 16px 22px; border-top: 1px solid var(--rule) }
 #individual-regular-price:not([hidden]) + .offer-action { border-top: 0 }
@@ -100,19 +101,18 @@ p, small { color: var(--muted) }
 .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); counter-reset: meeting }
 .steps li { counter-increment: meeting; background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 15px 18px }
 .steps h4 { font-size: 19px; margin-bottom: 5px }
-.steps h4::before { content: "0" counter(meeting); color: var(--gold); margin-inline-end: 10px; font-weight: 400 }
+.steps h4::before { content: "0" counter(meeting); color: var(--bronze); margin-inline-end: 10px; font-weight: 400 }
 .included { margin-top: 12px }
 
 .footer { padding-block: 0 26px; font-size: 13px }
 .legal-footer { display: flex; flex-wrap: wrap; gap: 9px 25px; padding-top: 14px; border-top: 1px solid var(--rule) }
 .legal-footer nav { display: flex; flex-wrap: wrap; gap: 5px 14px }
-.legal-footer a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: .24em }
+.legal-footer a { color: var(--bronze); text-decoration: underline; text-underline-offset: .24em }
 
 @media (max-width: 760px) {
   .wrap { width: min(570px, 100% - 32px) }
-  .hero { grid-template-columns: 1fr; gap: 22px; padding-block: 25px 29px }
-  .portrait { justify-self: center }
-  .hero h2 { margin-top: 16px }
+  .hero { grid-template-columns: clamp(78px, 23vw, 112px) minmax(0, 1fr); gap: 14px; align-items: start; padding-block: 25px 26px }
+  .hero h1 { font-size: clamp(27px, 7.6vw, 42px); text-wrap: initial }
   .benefits ul, .steps, .individual-newyear { grid-template-columns: 1fr }
   .benefits li { padding-inline: 12px 0 }
   .individual-cover { height: auto }
