@@ -49,14 +49,17 @@ a:focus-visible { outline: 2px solid var(--bronze); outline-offset: 4px }
 }
 .button:hover { box-shadow: inset 0 1px 0 var(--cream), 0 7px 22px rgb(158 99 32 / 29%); transform: translateY(-2px) }
 .legal-footer a { color: var(--bronze); text-decoration: underline; text-underline-offset: .24em }
-.individual-option { padding-block: clamp(24px, 6vw, 72px) 28px }
+.presenter { max-width: 1000px; padding-block: clamp(23px, 5vw, 52px) 14px; border-bottom: 1px solid var(--line); color: var(--muted) }
+.presenter p { max-width: 62ch; margin: 0 }
+.presenter .presenter-name { font: 500 clamp(26px, 4vw, 42px)/1.1 var(--display); color: var(--ink); margin-bottom: 5px }
+.individual-option { padding-block: 20px 28px }
 h1 { font: 500 clamp(32px, 5.3vw, 58px)/1.08 var(--display); letter-spacing: -.04em; margin: 0 0 14px; text-wrap: balance }
 p { margin: 0 0 16px }
 .individual-intro { max-width: 57ch; color: var(--muted); font-size: 17px }
 
 .price-card {
   position: relative;
-  max-width: 772px;
+  max-width: 1000px;
   margin-inline: auto;
   padding: clamp(18px, 4vw, 38px);
   border: 1px solid var(--line);
@@ -72,28 +75,34 @@ p { margin: 0 0 16px }
 .price-card li::before { content: "✓"; position: absolute; left: 0; color: var(--bronze); font-weight: 700 }
 .price-card li strong { color: var(--ink) }
 .price-note { margin: 12px 0 0; color: var(--muted); font-size: 13px }
+.service-details { font: 500 clamp(23px, 3vw, 31px)/1.15 var(--display); margin: 27px 0 0 }
 
 .individual-newyear {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: center;
   margin: 20px 0;
-  padding: 15px 18px 16px;
   border: 1px solid var(--gold-dark);
   border-radius: 12px;
   color: var(--wine-text);
   background: var(--wine);
   overflow: hidden;
 }
+.individual-cover { display: block; width: 100%; height: auto }
+.individual-offer-copy { padding: clamp(14px, 2.5vw, 24px) }
 .individual-offer-label { color: var(--gold-light); font-weight: 700 }
 .individual-offer-prices { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 16px; margin: 8px 0 }
 .individual-offer-prices .price { color: var(--gold-light) }
 .individual-newyear p { margin: 0 }
 
 .footer { padding-block: 0 24px; color: var(--muted); font-size: 13px }
-.legal-footer { display: flex; flex-wrap: wrap; gap: 10px 24px; max-width: 772px; margin-inline: auto; border-top: 1px solid var(--line); padding-top: 14px }
+.legal-footer { display: flex; flex-wrap: wrap; gap: 10px 24px; max-width: 1000px; margin-inline: auto; border-top: 1px solid var(--line); padding-top: 14px }
 .legal-footer p { margin: 0 }
 .legal-footer nav { display: flex; flex-wrap: wrap; gap: 5px 16px }
 
 @media (max-width: 760px) {
   .wrap { width: min(580px, 100% - 32px) }
+  .individual-newyear { grid-template-columns: 1fr }
   .price-card .button { width: 100% }
 }
 @media (prefers-reduced-motion: reduce) {
