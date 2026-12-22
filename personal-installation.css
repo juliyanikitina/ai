@@ -132,7 +132,16 @@ p, small { color: var(--muted) }
 .steps li p { color: var(--ink) }
 .steps h4 { font-size: 19px; margin-bottom: 5px }
 .steps h4::before { content: "0" counter(meeting); color: var(--bronze); margin-inline-end: 10px; font-weight: 400 }
-.included { margin-top: 12px }
+.session-results {
+  margin-top: 18px;
+  padding: clamp(16px, 3vw, 25px);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--paper), var(--soft-gold));
+}
+.session-results h3 { color: var(--bronze); font: 500 clamp(22px, 3vw, 29px)/1.2 var(--display) }
+.session-results ul { display: grid; gap: 7px; margin-top: 10px; padding-inline-start: 1.2em }
+.session-results li::marker { color: var(--bronze) }
 
 .footer { padding-block: 0 26px; font-size: 13px }
 .legal-footer { display: flex; flex-wrap: wrap; gap: 9px 25px; padding-top: 14px; border-top: 1px solid var(--rule) }
