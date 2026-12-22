@@ -161,3 +161,5 @@ summary:after{color:#ebc574}
 
 /* Keep both actions in view above the portrait on narrow screens. */
 @media (max-width:480px){.hero .lead{order:3}.hero .hero-actions{order:4;margin-bottom:24px}.hero .hero-portrait{order:5}}
+
+.pretraining-cover{width:100%;height:auto;border-radius:10px;margin-bottom:18px}
