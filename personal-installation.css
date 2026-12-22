@@ -117,7 +117,16 @@ p, small { color: var(--muted) }
 #individual-regular-price:not([hidden]) + .offer-action { border-top: 0 }
 .service-details { margin-top: 29px; font: 500 clamp(26px, 3vw, 35px)/1.15 var(--display) }
 .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); counter-reset: meeting }
-.steps li { counter-increment: meeting; background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 15px 18px }
+.steps li {
+  counter-increment: meeting;
+  background: linear-gradient(135deg, var(--soft-gold), var(--gold-bright));
+  border: 1px solid var(--gold-dark);
+  border-radius: 12px;
+  padding: 15px 18px;
+  box-shadow: inset 0 1px 0 var(--paper), 0 6px 16px rgb(89 55 18 / 10%);
+}
+.steps li + li { background: linear-gradient(135deg, var(--gold-bright), var(--gold)) }
+.steps li p { color: var(--ink) }
 .steps h4 { font-size: 19px; margin-bottom: 5px }
 .steps h4::before { content: "0" counter(meeting); color: var(--bronze); margin-inline-end: 10px; font-weight: 400 }
 .included { margin-top: 12px }
