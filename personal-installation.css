@@ -114,7 +114,9 @@ p, small { color: var(--muted) }
 .price { color: var(--bronze); font-size: clamp(31px, 5vw, 54px); line-height: 1.1; letter-spacing: -.038em; white-space: nowrap }
 .individual-newyear .price { color: var(--gold-bright) }
 #individual-regular-price { margin: 20px 24px 0 }
-.offer-action { display: flex; align-items: center; flex-wrap: wrap; gap: 9px 17px; padding: 16px 22px; border-top: 1px solid var(--rule) }
+.offer-action { display: grid; justify-items: start; gap: 9px; padding: 16px 22px; border-top: 1px solid var(--rule); scroll-margin-top: 20px }
+.offer-action h3 { color: var(--bronze); font-size: clamp(20px, 3vw, 26px) }
+.transfer-phone, #individual-transfer-amount { white-space: nowrap; color: var(--ink) }
 #individual-regular-price:not([hidden]) + .offer-action { border-top: 0 }
 .service-details { margin-top: 29px; font: 500 clamp(26px, 3vw, 35px)/1.15 var(--display) }
 .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); counter-reset: meeting }
