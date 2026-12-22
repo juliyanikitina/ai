@@ -116,7 +116,7 @@ p, small { color: var(--muted) }
 #individual-regular-price { margin: 20px 24px 0 }
 .offer-action { display: grid; justify-items: start; gap: 9px; padding: 16px 22px; border-top: 1px solid var(--rule); scroll-margin-top: 20px }
 .offer-action h3 { color: var(--bronze); font-size: clamp(20px, 3vw, 26px) }
-.transfer-phone, #individual-transfer-amount { white-space: nowrap; color: var(--ink) }
+.transfer-phone { white-space: nowrap; color: var(--ink) }
 .transfer-contacts { display: flex; flex-wrap: wrap; gap: 8px }
 #individual-regular-price:not([hidden]) + .offer-action { border-top: 0 }
 .service-details { margin-top: 29px; font: 500 clamp(26px, 3vw, 35px)/1.15 var(--display) }
