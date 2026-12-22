@@ -117,6 +117,7 @@ p, small { color: var(--muted) }
 .offer-action { display: grid; justify-items: start; gap: 9px; padding: 16px 22px; border-top: 1px solid var(--rule); scroll-margin-top: 20px }
 .offer-action h3 { color: var(--bronze); font-size: clamp(20px, 3vw, 26px) }
 .transfer-phone, #individual-transfer-amount { white-space: nowrap; color: var(--ink) }
+.transfer-contacts { display: flex; flex-wrap: wrap; gap: 8px }
 #individual-regular-price:not([hidden]) + .offer-action { border-top: 0 }
 .service-details { margin-top: 29px; font: 500 clamp(26px, 3vw, 35px)/1.15 var(--display) }
 .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); counter-reset: meeting }
@@ -144,6 +145,7 @@ p, small { color: var(--muted) }
   .steps, .individual-newyear { grid-template-columns: 1fr }
   .individual-cover { height: auto }
   .offer-action { padding-inline: 16px }
+  .transfer-contacts { width: 100% }
   .offer-action .button, .benefits-checkout { width: 100% }
 }
 @media (max-width: 510px) {
