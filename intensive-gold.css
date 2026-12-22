@@ -1,12 +1,19 @@
-/* Black leather, warm light, brushed gold. Photograph stays unfiltered. */
-:root{color-scheme:dark;--paper:#171614;--panel:#211f1c;--panel-raised:#292621;--ink:#f8f5ee;--muted:#c4bdb0;--gold:#d9b976;--gold-bright:#f3dbaa;--line:#c4a56a35;font-synthesis:none}
+/* Burgundy, warm light and brushed gold. */
+:root{color-scheme:dark;--paper:#321320;--panel:#481e2d;--panel-raised:#542335;--ink:#f8f5ee;--muted:#ebd3d9;--gold:#d9b976;--gold-bright:#f3dbaa;--line:#c4a56a35;font-synthesis:none}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:30px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.65}
-body:before{content:"";position:absolute;inset:0 0 auto;height:1000px;z-index:-1;background:radial-gradient(ellipse at 85% 18%,#966b2420,transparent 55%);pointer-events:none}
+body:before{content:"";position:absolute;inset:0 0 auto;height:1000px;z-index:-1;background:radial-gradient(ellipse at 85% 18%,#bd526b55,transparent 55%);pointer-events:none}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
 img{max-width:100%;display:block}
+.individual-newyear{margin:22px 0;background:#68273d;border:1px solid #d5ab5c80;border-radius:16px;overflow:hidden;padding:0 20px 14px}
+.individual-newyear img{width:calc(100% + 40px);max-width:none;margin:0 -20px 16px}
+.individual-offer-label{color:var(--gold-bright);font-size:14px;font-weight:700}
+.individual-offer-prices{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.individual-offer-prices del{color:var(--muted);font-size:18px}
+.individual-newyear p{margin:0;color:var(--muted)}
+#individual [hidden]{display:none}
 .wrap{width:min(1240px,100%);padding-inline:36px;margin-inline:auto}
 .nav{min-height:102px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}
 .brand{display:inline-flex;gap:8px;align-items:baseline;font-size:25px;font-weight:800;letter-spacing:-.8px;white-space:nowrap}
@@ -59,11 +66,11 @@ p{margin-block:0 20px}
 .lesson-meta{font-size:12px;letter-spacing:1.25px}
 .lesson h3{font-size:27px;margin:10px 0 14px;letter-spacing:-.6px}
 .lesson p{font-size:16px;max-width:870px;color:var(--muted)}
-.result{padding:17px 20px;border-left:2px solid #b48c49;background:#28231b;font-size:16px;color:#ece3d1;border-radius:0 10px 10px 0}
+.result{padding:17px 20px;border-left:2px solid #b48c49;background:#582537;font-size:16px;color:#ece3d1;border-radius:0 10px 10px 0}
 .result span{display:block;font-size:12px;letter-spacing:1.3px;margin-bottom:6px;color:var(--gold)}
 .lesson-symbol{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);align-self:center;color:var(--gold);font-size:26px}
 .profession-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.profession-grid article{border:1px solid var(--line);background:linear-gradient(130deg,#29251e,#211f1c);padding:30px 26px;border-radius:18px}
+.profession-grid article{border:1px solid var(--line);background:linear-gradient(130deg,#5b2637,#481e2d);padding:30px 26px;border-radius:18px}
 .agent-tag{font-size:14px;font-weight:800;letter-spacing:1.2px;color:var(--gold-bright)}
 .profession-grid h3{font-size:24px;margin:22px 0 12px;letter-spacing:-.4px}
 .profession-grid p{font-size:16px;color:var(--muted);margin:0}
@@ -74,7 +81,7 @@ p{margin-block:0 20px}
 .ai-map-gift p{font-size:16px;color:var(--muted);max-width:650px;margin:0}
 .ai-map-gift .button{font-size:14px;padding-inline:24px}
 .join{padding-top:64px}
-.price-card{max-width:850px;margin:auto;background:linear-gradient(125deg,#30291e,#23201c 75%);border:1px solid #c9a36580;border-radius:24px;padding:42px 48px;box-shadow:0 30px 70px #0003}
+.price-card{max-width:850px;margin:auto;background:linear-gradient(125deg,#662b3e,#401929 75%);border:1px solid #c9a36580;border-radius:24px;padding:42px 48px;box-shadow:0 30px 70px #0003}
 .price-label{font-size:13px;color:var(--gold);letter-spacing:1.4px}
 .price-date{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;margin-top:26px}
 .price-date strong{font-size:24px;font-weight:500}
@@ -120,17 +127,17 @@ details p{font-size:16px;color:var(--muted);margin:15px 35px 0 0}
 .button{background:linear-gradient(115deg,#f6dfa1 0%,#d5ab5c 48%,#eac777 100%);border-color:#f1d99e;box-shadow:inset 0 1px 0 #fff6d8,0 5px 24px #c0923426}
 .workspace{border-top-color:#c49a51;border-bottom-color:#c49a5160}
 .workspace h2,.section>h2,.faq>h2{color:#f0d49b}
-.agent-card{border-color:#b38c4b66;background:linear-gradient(130deg,#30281c,#211f1c 70%)}
+.agent-card{border-color:#b38c4b66;background:linear-gradient(130deg,#30281c,#481e2d 70%)}
 .avatar{background:linear-gradient(135deg,#eed392,#bd934e);color:#2d2112;border-color:#edcb87}
 .lesson{border-bottom-color:#bd944c65}
 .day{color:#e5bf75}
 .lesson-meta{color:#e5bf75}
-.result{border-left-color:#edc77d;background:linear-gradient(90deg,#49392070,#29231b40)}
-.lesson-symbol{color:#f6dfa2;border-color:#d5aa5f;background:#3f301a}
-.profession-grid article{border-top:2px solid #d2a65b;background:linear-gradient(145deg,#372b1c,#211f1c 70%)}
+.result{border-left-color:#edc77d;background:linear-gradient(90deg,#a7466570,#61263d70)}
+.lesson-symbol{color:#f6dfa2;border-color:#d5aa5f;background:#6b3143}
+.profession-grid article{border-top:2px solid #d2a65b;background:linear-gradient(145deg,#62293d,#481e2d 70%)}
 .ai-map-gift{border-color:#c39b55a3}
 .gift-mark{color:#f0cb7c;text-shadow:0 0 22px #e6b54c30}
-.price-card{border-color:#dfb66a;box-shadow:0 0 0 5px #b48d4310,0 25px 70px #0003;background:linear-gradient(125deg,#49371f,#28221a 62%,#23201c)}
+.price-card{border-color:#dfb66a;box-shadow:0 0 0 5px #b48d4310,0 25px 70px #0003;background:linear-gradient(125deg,#713047,#522234 62%,#401929)}
 .price-label{display:inline-block;padding:7px 13px;border:1px solid #cba45e99;border-radius:6px;color:#f3d99e;background:#bd944818}
 .price{color:#f6d58b}
 summary:after{color:#ebc574}
@@ -138,7 +145,7 @@ summary:after{color:#ebc574}
 .agent-card{background:linear-gradient(120deg,#eddaa9,#c9a568 78%,#dfbd7e);border-color:#edcd91;box-shadow:inset 0 1px 0 #fff0c6;color:#291f10}
 .agent-card h3{color:#291f10;font-weight:700}
 .agent-card p{color:#47371e}
-.agent-card .avatar{background:#3b2c19;border-color:#8d6b37;color:#f5d99e}
+.agent-card .avatar{background:#512336;border-color:#8d6b37;color:#f5d99e}
 .lesson .day{width:68px;height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:50%;background:linear-gradient(135deg,#f1d99f,#c79c51);border:1px solid #eed399;box-shadow:inset 0 1px 0 #fff0c6,0 5px 18px #0002;color:#302310;font-size:27px;font-weight:600;letter-spacing:-1px;line-height:1.1}
 .lesson .day span{color:#433016;font-size:12px;letter-spacing:.6px;line-height:1.2;margin:0}
 .agent-tag{display:inline-flex;align-items:center;justify-content:center;border:1px solid #d7af67;border-radius:99px;background:linear-gradient(120deg,#ae833422,#e5bf6920);padding:9px 17px;line-height:1.2;color:#f6d895;font-size:14px;font-weight:700;letter-spacing:.7px;box-shadow:inset 0 1px 0 #f6d58a16}
