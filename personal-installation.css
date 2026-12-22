@@ -157,7 +157,7 @@ p, small { color: var(--muted) }
   .button:hover { transform: none }
 }
 
-.social-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px }
+.social-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px }
 .social-links .button {
   min-height: 34px;
   padding: 5px 12px;
