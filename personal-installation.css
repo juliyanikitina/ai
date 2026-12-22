@@ -99,6 +99,7 @@ p, small { color: var(--muted) }
 .benefits li:nth-child(2) p { color: var(--wine-text) }
 .benefits li:nth-child(2) h3 { color: var(--gold-bright) }
 .benefits h3 { font-family: var(--display); font-size: clamp(22px, 3vw, 29px); font-weight: 500; color: var(--bronze); margin-bottom: 7px }
+.benefits-checkout { margin-top: 20px }
 
 .individual-option { padding-block: clamp(16px, 4vw, 40px) 36px }
 .service-lead { font-size: clamp(15px, 2vw, 18px) }
@@ -141,7 +142,7 @@ p, small { color: var(--muted) }
   .steps, .individual-newyear { grid-template-columns: 1fr }
   .individual-cover { height: auto }
   .offer-action { padding-inline: 16px }
-  .offer-action .button { width: 100% }
+  .offer-action .button, .benefits-checkout { width: 100% }
 }
 @media (max-width: 510px) {
   .benefits ul { grid-template-columns: 1fr }
@@ -152,5 +153,10 @@ p, small { color: var(--muted) }
   .button:hover { transform: none }
 }
 
-.social-links { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-bottom: 20px }
-.social-links .button { min-height: 42px; font-size: 15px }
+.social-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px }
+.social-links .button {
+  min-height: 34px;
+  padding: 5px 12px;
+  font-size: 13px;
+  box-shadow: none;
+}
