@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Юлия Никитина · Портфолио ИИ-проектов</title>
+<meta name="description" content="10 практических кейсов внедрения ИИ-агентов, обучения и автоматизации бизнеса. Портфолио Юлии Никитиной.">
+<meta property="og:title" content="Юлия Никитина · 10 кейсов внедрения ИИ">
+<meta property="og:description" content="Как эксперты, предприниматели и команды применяют ИИ в реальных рабочих процессах.">
+<meta property="og:image" content="https://juliyanikitina.github.io/ai/assets/yulia-black-gold-portrait.jpg">
+<meta property="og:url" content="https://juliyanikitina.github.io/ai/cases/">
+<link rel="canonical" href="https://juliyanikitina.github.io/ai/cases/">
+<style>
+:root{color-scheme:light;--ink:#221d1b;--muted:#655852;--burgundy:#491b2c;--deep:#26151e;--gold:#c9a568;--paper:#fffaf2;--border:#e5d9c9;--white:#fffdf9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1,h2,h3,p,ul{margin-top:0}
+h1,h2,h3{line-height:1.15}
+a{color:inherit}
+a:focus-visible{outline:3px solid #b68538;outline-offset:4px}
+.wrap{max-width:1140px;width:calc(100% - 48px);margin:0 auto}
+.mast{background:var(--deep);color:var(--white);position:relative;overflow:hidden}
+.topbar{padding:20px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff25;gap:12px}
+.brand{text-decoration:none;letter-spacing:.09em;font-size:.78rem;font-weight:650;text-transform:uppercase}
+.brand b{color:#f2d498}
+.toplink{font-size:.9rem;color:#f5dca7;text-decoration:none;border-bottom:1px solid #f5dca780}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(22px,5vw,64px);align-items:center;padding:clamp(36px,7vw,76px) 0}
+.eyebrow{font-size:.77rem;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:#edcf91;margin-bottom:14px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2.8rem,6vw,5.25rem);letter-spacing:-.045em;margin-bottom:18px}
+h1 em{font-style:normal;color:#edcf91}
+.hero p.lead{max-width:630px;color:#f1e8df;font-size:clamp(1rem,2vw,1.15rem);margin-bottom:24px}
+.hero-links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.button{display:inline-block;background:#e8c785;color:#2b1720;border-radius:999px;text-decoration:none;padding:12px 20px;font-weight:700}
+.hero-tag{display:block;font-size:.88rem;color:#e6d8d0}
+.hero-img{width:100%;max-width:350px;justify-self:center;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:44% 44% 8px 8px;border:1px solid #d1b277;box-shadow:0 12px 60px #0005}
+.intro{padding:44px 0 26px;display:grid;grid-template-columns:1fr .8fr;gap:30px;align-items:end}
+.kicker{margin-bottom:9px;text-transform:uppercase;font-weight:700;letter-spacing:.13em;color:#916b40;font-size:.76rem}
+h2{font:400 clamp(2rem,4.4vw,3.5rem)/1.15 Georgia,"Times New Roman",serif;color:var(--burgundy);letter-spacing:-.025em;margin-bottom:0}
+.intro p:last-child{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-bottom:56px}
+.case{background:var(--white);border:1px solid var(--border);border-radius:18px;box-shadow:0 6px 18px #3c1d2210;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:12px}
+.case-top{display:flex;gap:15px;padding:20px;align-items:center;border-bottom:1px solid #e9ded0}
+.photo{flex:0 0 86px;width:86px;height:86px;border-radius:50%;overflow:hidden;background:#e9d9c5;border:2px solid #c8a76e}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 34%}
+.case-heading{min-width:0}
+.number{font-size:.71rem;font-weight:750;letter-spacing:.06em;color:#956d37;margin-bottom:7px;text-transform:uppercase}
+.number span{letter-spacing:0;text-transform:none}
+h3{font:600 clamp(1.17rem,2vw,1.45rem)/1.15 system-ui,sans-serif;overflow-wrap:anywhere;color:var(--burgundy);margin:0 0 5px}
+.case-heading p{color:var(--muted);font-size:.88rem;margin:0;line-height:1.3}
+.case-body{padding:20px;flex:1;display:flex;flex-direction:column}
+.label{font-size:.74rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:#745022;margin-bottom:9px}
+ul{padding:0 0 0 1.2em;margin-bottom:18px}
+li{padding-left:4px;margin-bottom:7px}
+li::marker{color:#b48c4f}
+.result{background:#f6eadc;border-left:3px solid #b38b4d;border-radius:2px 9px 9px 2px;padding:13px 15px;margin-top:auto}
+.result p:last-child{margin-bottom:0;font-size:.96rem;line-height:1.5}
+.foot{background:var(--deep);color:#eee5dd;padding:32px 0}
+.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot p{max-width:720px;margin:0;font-size:.92rem}
+.foot a{color:#f0ce8b;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:730px){.wrap{width:calc(100% - 28px)}.hero{grid-template-columns:1fr;padding:32px 0 40px;gap:24px}.hero-img{aspect-ratio:4/5;max-width:210px;grid-row:1}.hero .eyebrow{margin-bottom:6px}.hero h1{font-size:clamp(2.5rem,10vw,3.6rem)}.intro{grid-template-columns:1fr;padding-top:30px;gap:12px}.grid{grid-template-columns:1fr;gap:14px;padding-bottom:36px}.case-top,.case-body{padding:17px}.photo{flex-basis:66px;width:66px;height:66px}.brand{font-size:.69rem}.toplink{font-size:.82rem}.hero-links{gap:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="mast" id="top"><div class="wrap"><nav class="topbar" aria-label="Навигация"><a class="brand" href="#top"><b>ИИ</b> · Юлия Никитина</a><a class="toplink" href="#cases">Все кейсы ↓</a></nav><div class="hero"><div><p class="eyebrow">ПОРТФОЛИО · ИИ И АВТОМАТИЗАЦИЯ</p><h1>Из обучения<br>в <em>реальную практику</em></h1><p class="lead">Юлия Никитина — предприниматель, преподаватель нейросетей и эксперт по внедрению ИИ-агентов. Помогаю экспертам, предпринимателям и командам применять искусственный интеллект к реальным задачам бизнеса: от создания контента и сайтов до автоматизации процессов.</p><div class="hero-links"><a class="button" href="#cases">Смотреть 10 кейсов</a><span class="hero-tag">Обучение · агенты · цифровые продукты</span></div></div><img class="hero-img" src="../assets/yulia-black-gold-portrait.jpg" alt="Юлия Никитина" fetchpriority="high"></div></div></header>
+<main class="wrap" id="cases"><section class="intro" aria-labelledby="heading"><div><p class="kicker">10 кейсов из практики</p><h2 id="heading">Уже используют<br>свои ИИ-команды</h2></div><p>Практические кейсы из разных сфер: что было внедрено, какие задачи решают пользователи и как ИИ вписался в ежедневную работу.</p></section><div class="grid"><article class="case" id="case-1"><header class="case-top"><div class="photo"><img src="../assets/cases/yulia-deyneko.webp" alt="Юлия Дейнеко — Блогер · цифровые продукты" loading="lazy" decoding="async" width="397" height="700"></div><div class="case-heading"><div class="number">КЕЙС 01 <span>· Цифровые продукты</span></div><h3>Юлия Дейнеко</h3><p>Блогер · цифровые продукты</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Самостоятельно создаёт сайты для собственных продуктов с помощью ИИ.</li><li>Анализирует обращения из нескольких соцсетей и выделяет диалоги, где нужно личное участие</li><li>Помогает отвечать в закрытых сообществах и работает как ИИ-продажник</li><li>Поддерживает создание ботов, лендингов, контента и новых цифровых продуктов</li></ul><div class="result"><p class="label">Практический результат</p><p>Экономия времени и затрат на отдельных специалистов — плюс новые продукты и источники дохода.</p></div></div></article>
+<article class="case" id="case-2"><header class="case-top"><div class="photo"><img src="../assets/cases/yulia-shadrina.webp" alt="Юлия Шадрина — Дизайнер · стилист · телеведущая" loading="lazy" decoding="async" width="525" height="700"></div><div class="case-heading"><div class="number">КЕЙС 02 <span>· Дизайн и контент</span></div><h3>Юлия Шадрина</h3><p>Дизайнер · стилист · телеведущая</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Фотореалистичные эскизы формы и ИИ-модели в дизайнерской одежде</li><li>Ролики о продуктах, расчёт стоимости и коммерческие предложения</li><li>Поиск материалов, поставщиков и оптимальных вариантов производства</li></ul><div class="result"><p class="label">Практический результат</p><p>Для крупных заказчиков быстрее собираются концепция, визуализация, расчёты и материалы для согласования.</p></div></div></article>
+<article class="case" id="case-3"><header class="case-top"><div class="photo"><img src="../assets/cases/vladimir-yavorsky.webp" alt="Владимир Яворский — Оптовая продажа строительных материалов" loading="lazy" decoding="async" width="700" height="700"></div><div class="case-heading"><div class="number">КЕЙС 03 <span>· Управление бизнесом</span></div><h3>Владимир Яворский</h3><p>Оптовая продажа строительных материалов</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Анализ клиентской базы: кто пришёл, кто ушёл и какие действия нужны</li><li>Формирование заказов товаров на склад и перемещений между складами</li><li>В разработке — приложение с инструкциями для новых сотрудников</li></ul><div class="result"><p class="label">Практический результат</p><p>Руководитель быстрее получает аналитику и решения по запасам, а обучение новичков переходит в единый стандарт.</p></div></div></article>
+<article class="case" id="case-4"><header class="case-top"><div class="photo"><img src="../assets/cases/veronika-goltyaeva.webp" alt="Вероника Гольтяева — Авторские чаи · астропсихология" loading="lazy" decoding="async" width="700" height="700"></div><div class="case-heading"><div class="number">КЕЙС 04 <span>· Маркетинг</span></div><h3>Вероника Гольтяева</h3><p>Авторские чаи · астропсихология</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Гайды, визуалы и описания авторских чаёв</li><li>Поиск клиентов, баз, выставок и ярмарок</li><li>Коммерческие предложения, рассылки и поддержка продаж</li></ul><div class="result"><p class="label">Практический результат</p><p>Знания и физический продукт превращаются в понятную линейку материалов, каналов продвижения и продаж.</p></div></div></article>
+<article class="case" id="case-5"><header class="case-top"><div class="photo"><img src="../assets/cases/elena-tokareva.webp" alt="Елена Токарева — основатель эклерной" loading="lazy" decoding="async" width="1000" height="529"></div><div class="case-heading"><div class="number">КЕЙС 05 <span>· Производство</span></div><h3>Эклерная · Елена Токарева</h3><p>Производство · кондитерская</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Структурирует рецепты и технологические данные</li><li>Сводит квартальные отчёты и помогает анализировать показатели</li><li>Готовит визуалы и презентационные материалы</li></ul><div class="result"><p class="label">Практический результат</p><p>То, что откладывалось из-за объёма, превращается в регулярный управляемый процесс.</p></div></div></article>
+<article class="case" id="case-6"><header class="case-top"><div class="photo"><img src="../assets/cases/marina-likhtorovich.webp" alt="Марина Лихторович — HR · Executive Search" loading="lazy" decoding="async" width="700" height="700"></div><div class="case-heading"><div class="number">КЕЙС 06 <span>· HR и коммуникации</span></div><h3>Марина Лихторович</h3><p>HR · Executive Search</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Структурирует переписки, материалы и большие объёмы информации</li><li>Готовит презентации и документы к выступлениям</li><li>Помогает держать в фокусе проекты, связи и договорённости</li></ul><div class="result"><p class="label">Практический результат</p><p>Основатель HR-агентства «ЛЮДИ» получает цифровую поддержку без расширения ручной рутины.</p></div></div></article>
+<article class="case" id="case-7"><header class="case-top"><div class="photo"><img src="../assets/cases/derufa.webp" alt="DERUFA — Розница · краски" loading="lazy" decoding="async" width="1000" height="525"></div><div class="case-heading"><div class="number">КЕЙС 07 <span>· Продажи</span></div><h3>DERUFA</h3><p>Розница · краски</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Находит целевые базы партнёров и клиентов</li><li>Готовит коммерческие предложения</li><li>Помогает проводить рассылки и обрабатывать ответы</li></ul><div class="result"><p class="label">Практический результат</p><p>Больше охват, быстрее выход на контакт и меньше ручной работы в продажах.</p></div></div></article>
+<article class="case" id="case-8"><header class="case-top"><div class="photo"><img src="../assets/cases/kartikeya.webp" alt="Картикея — Нейрозапуск проекта" loading="lazy" decoding="async" width="1000" height="525"></div><div class="case-heading"><div class="number">КЕЙС 08 <span>· Цифровой запуск</span></div><h3>Картикея</h3><p>Нейрозапуск проекта</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Объединены книга, программы, наставничество и миссия проекта</li><li>Созданы позиционирование, сайт и продуктовые страницы</li><li>Подготовлены бот и сценарии продаж</li></ul><div class="result"><p class="label">Практический результат</p><p>Цифровая экосистема опубликована и подготовлена к самостоятельному развитию.</p></div></div></article>
+<article class="case" id="case-9"><header class="case-top"><div class="photo"><img src="../assets/cases/crystal.webp" alt="CRYSTAL · Икорный сомелье — Нейрозапуск семейного бизнеса" loading="lazy" decoding="async" width="700" height="700"></div><div class="case-heading"><div class="number">КЕЙС 09 <span>· Цифровой запуск</span></div><h3>CRYSTAL · Икорный сомелье</h3><p>Нейрозапуск семейного бизнеса</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Экспертиза семейного бизнеса упакована в продукт</li><li>Созданы лендинг, бот, гайд и предложение</li><li>Подготовлены стратегия прогрева и сценарий запуска</li></ul><div class="result"><p class="label">Практический результат</p><p>Продукт и инфраструктура подготовлены к выходу на рынок без неподтверждённых обещаний продаж.</p></div></div></article>
+<article class="case" id="case-10"><header class="case-top"><div class="photo"><img src="../assets/cases/yana-galskikh.webp" alt="Яна Гальских — семейный генеалог" loading="lazy" decoding="async" width="1200" height="675"></div><div class="case-heading"><div class="number">КЕЙС 10 <span>· Экспертная практика</span></div><h3>Яна Гальских</h3><p>Семейный генеалог</p></div></header><div class="case-body"><p class="label">Что внедрили и используют</p><ul><li>Помогает искать сведения о предках и систематизировать найденные материалы</li><li>Поддерживает составление родословной и восстановление семейных связей</li><li>Помогает визуализировать историю семьи и генеалогическое древо</li></ul><div class="result"><p class="label">Практический результат</p><p>Настроен агент для работы с семейной историей: от поиска информации до наглядного представления родословной.</p></div></div></article></div></main>
+<footer class="foot"><div class="wrap"><p>Юлия Никитина · Портфолио кейсов внедрения и применения ИИ. Описание конкретных проектов, без обещаний финансовых результатов и универсальных гарантий.</p><a href="#top">Наверх ↑</a></div></footer>
+</body></html>
